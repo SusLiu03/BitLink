@@ -25,9 +25,3 @@ Deployed on a DigitalOcean Ubuntu instance, using Nginx as a reverse proxy and a
 We had to reconfigure the routing and redownloading the packages through npm.
 
 Start at the page: http://137.184.186.52/login
-
-A test account that can be used for login is:
-
-Username: jchan20@uci.edu
-
-Password: tester123
